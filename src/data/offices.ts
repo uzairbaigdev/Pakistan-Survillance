@@ -1,0 +1,26 @@
+export const officeLocations = {
+  head: {
+    name: "Karachi Head Office",
+    eyebrow: "Our main office",
+    title: "Visit the Pakistan Surveillance Head Office.",
+    description: "Speak with our team about CCTV, access control, intercom, and security system planning.",
+    address: "Office #202, 2nd Floor, M Yousuf Chamber, K.C.H.S.U, Block 7/8, Shahra-e-Faisal near MCB Bank, adjacent to Masjid-e-Maqbool, 75350, Karachi, Pakistan",
+    phone: "+92 300 2369330",
+    phoneHref: "tel:+923002369330",
+    mapHref: "https://maps.google.com/?q=M+Yousuf+Chamber+Shahra-e-Faisal+Karachi",
+    image: "/reference/Pakistan-Surveillance-Karachi-Shop.jpg",
+    imageAlt: "Pakistan Surveillance showroom in Karachi",
+  },
+  dha: {
+    name: "DHA Experience Center",
+    eyebrow: "Regional services office in DHA Karachi",
+    title: "Visit our DHA Experience Center.",
+    description: "Talk with our team about surveillance equipment and security solutions for your home or business.",
+    address: "Lane 8, Khayaban-e-Ittehad Road, Bukhari Commercial Area, Phase 6, Defence Housing Authority, Karachi, 75500, Pakistan",
+    phone: "+92 300 2369330",
+    phoneHref: "tel:+923002369330",
+    mapHref: "https://maps.google.com/?q=Bukhari+Commercial+Area+Phase+6+Karachi",
+    image: "/reference/home-bg.png",
+    imageAlt: "Outdoor CCTV cameras used in surveillance systems",
+  },
+};
